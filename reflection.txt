@@ -1,0 +1,5 @@
+1. Components created: DetailedBirthdayItem, SimpleBirthdayItem, BirthdayList, MonthBirthdays, and TodayBirthdays.
+
+2. Passing props: Data like person and countdown were passed from parent components to child components as props.
+
+3. Using .map() and destructuring: .map() iterates over the people array to render a component for each person, and destructuring extracts fields like name, image, and birthday from each person object.
